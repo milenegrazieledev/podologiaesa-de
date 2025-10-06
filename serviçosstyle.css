@@ -1,0 +1,218 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  color: #333;
+  line-height: 1.6;
+}
+
+header {
+  background: #073b4c;
+  color: #fff;
+  padding: 15px 0;
+}
+
+header .container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 90%;
+  margin: auto;
+}
+
+header .logo {
+  font-size: 1.5rem;
+}
+
+header nav ul {
+  list-style: none; 
+  display: flex; 
+  gap: 20px; 
+}
+
+header nav a {
+  color: #fff;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.card .preco {
+  font-weight: bold;
+  color: #118ab2;
+  margin-top: 5px;
+}
+
+.valores {
+  padding: 60px 0;
+  background: #f4f4f4;
+}
+
+.valores h2 {
+  text-align: center;
+  color: #073b4c;
+  margin-bottom: 20px;
+}
+
+.valores table {
+  width: 60%;
+  border-collapse: collapse;
+  margin: 20px auto;
+  background: #fff;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+.valores th, .valores td {
+  padding: 15px;
+  border-bottom: 1px solid #ddd;
+  text-align: left;
+}
+
+.valores th {
+  background:#073b4c;
+  color: #fff;
+}
+
+.valores tr:hover {
+  background: #f1f1f1;
+}
+
+.beneficios {
+  padding: 80px 0;
+  text-align: center;
+  background:#073b4c2f;
+}
+
+.beneficios h2 {
+  color: #073b4c;
+  margin-bottom: 20px;
+    font-size: 2rem;
+}
+
+.beneficios ul {
+  list-style: none;
+  max-width: 600px;
+  margin: 0 auto;
+  text-align: left; 
+}
+
+.beneficios ul li {
+  margin-bottom: 12px;
+  font-size: 1.1rem;
+  padding-left: 25px;
+  position: relative;
+}
+
+.beneficios ul li::before {
+  content: "✔";
+  color: #06d6a0;
+  position: absolute;
+  left: 0;
+}
+
+.cta {
+  background:#073b4c;
+;
+  color: #fff;
+  text-align: center;
+  padding: 60px 20px;
+}
+
+.cta h2 {
+  font-size: 2rem;
+  margin-bottom: 10px;
+}
+
+.cta p {
+  margin-bottom: 20px;
+}
+
+.cta .btn {
+  display: inline-block;
+  padding: 12px 25px;
+  background: #ffd166;
+  color: #333;
+  font-weight: bold;
+  border-radius: 8px;
+  text-decoration: none;
+  transition: background 0.3s;
+}
+
+.cta .btn:hover {
+  background: #ffb703;
+}
+
+.servicos {
+  padding: 60px 0;
+  background: #fff;
+}
+
+.servicos h1 {
+  text-align: center;
+  font-size: 2.2rem;
+  color: #073b4c;
+  margin-bottom: 40px;
+}
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 30px;
+}
+
+.card {
+  background: #fdfdfd;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+    }
+
+footer {
+  background: #073b4c;
+  color: #fff;
+  text-align: center;
+  padding: 20px 10px;
+  margin-top: 40px;
+}
+
+footer a {
+  color: #ffd166;
+  text-decoration: none;
+  margin: 0 5px;
+  transition: opacity 0.3s;
+}
+
+footer a:hover {
+  opacity: 0.8;
+}
+@media (max-width: 768px) {
+  header .container {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  nav ul {
+    flex-direction: column;
+    gap: 10px;
+    margin-top: 10px;
+  }
+
+  .sobre h1 {
+    font-size: 1.8rem;
+  }
+
+  .sobre img {
+    max-width: 100%;
+  }
+}

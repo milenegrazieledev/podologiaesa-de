@@ -1,0 +1,187 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  line-height: 1.7;
+  color: #333;
+  background-color: #f9f9f9;
+}
+
+header {
+  background: #073b4c;
+  color: #fff;
+  padding: 15px 0;
+}
+
+header .container {
+  width: 90%;
+  margin: auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  font-size: 1.5rem;
+  font-weight: bold;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+}
+
+nav ul li a {
+  color: #fff;
+  text-decoration: none;
+  font-weight: bold;
+  transition: color 0.3s ease;
+}
+
+nav ul li a:hover {
+  color: #025e4b;
+}
+.redes {
+  list-style: none;  /* remove os pontinhos */
+  display: flex;
+  gap: 20px;
+  margin: 15px 0;
+  padding: 0;
+}
+
+.redes li a {
+  text-decoration: none;
+  color: #073b4c;
+  font-weight: bold;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  transition: color 0.3s;
+}
+
+.redes li a:hover {
+  color: #025e4b;
+}
+
+.redes i {
+  font-size: 20px; /* tamanho dos ícones */
+}
+
+.contato {
+  padding: 20px 50px;
+  background: #fff;
+}
+
+.contato .container {
+  max-width: 900px;
+  margin: auto;
+}
+
+.contato h1 {
+  font-size: 2rem;
+  color: #073b4c;
+  margin-bottom: 4px;
+}
+
+.contato h2 {
+  font-size: 1.4rem;
+  color: #073b4c;
+  margin-top: 2px;
+  margin-bottom: 1px;
+}
+
+.contato p {
+  margin-top: 0;
+  margin-bottom: 9px;
+  color: #555;
+}
+
+
+.contato ul {
+  list-style: none;
+  padding: 0;
+  margin: 10px 0;
+  display: flex;
+  gap: 15px;
+}
+
+.contato ul li {
+  display: flex;
+  align-items: center;
+}
+
+.contato ul li a {
+  text-decoration: none;
+  color: #073b4c;
+  font-weight: bold;
+  transition: color 0.3s ease;
+}
+
+.contato ul li a:hover {
+  color: #025e4b;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  margin-top: 10px;
+  background: #f1fafa;
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+}
+
+form label {
+  font-weight: bold;
+  color: #333;
+}
+
+form input,
+form textarea {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 1rem;
+  transition: border 0.3s ease;
+}
+
+form input:focus,
+form textarea:focus {
+  outline: none;
+  border: 1px solid #073b4c;
+}
+
+form button {
+  background: #073b4c;
+  color: #fff;
+  font-size: 1rem;
+  padding: 12px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+form button:hover {
+  background: #025e4b;
+}
+
+footer {
+  background: #073b4c;
+  color: #fff;
+  text-align: center;
+  padding: 20px;
+  margin-top: 40px;
+}
+
+footer .container {
+  max-width: 900px;
+  margin: auto;
+}
